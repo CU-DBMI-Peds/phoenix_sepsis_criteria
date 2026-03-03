@@ -75,7 +75,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.crt_prolonged` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.crt_prolonged`
 SET crt_prolonged_3 = NULL, crt_prolonged_5 = NULL, crt_prolonged_time = NULL
-WHERE crt_prolonged_time - eclock > 60 * 12
+WHERE eclock - crt_prolonged_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

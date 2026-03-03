@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.anc` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.anc`
 SET anc = NULL, anc_time = NULL
-WHERE anc_time - eclock > 60 * 24
+WHERE eclock - anc_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

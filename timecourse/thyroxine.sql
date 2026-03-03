@@ -34,7 +34,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.thyroxine` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.thyroxine`
 SET thyroxine = NULL, thyroxine_time = NULL
-WHERE thyroxine_time - eclock > 60 * 24
+WHERE eclock - thyroxine_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

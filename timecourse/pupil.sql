@@ -116,7 +116,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.pupil` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.pupil`
 SET pupil = NULL, pupil_time = NULL
-WHERE pupil_time - eclock > 60 * 6
+WHERE eclock - pupil_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

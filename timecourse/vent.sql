@@ -111,27 +111,27 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.vent` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.vent`
 SET map_vent = NULL, map_vent_time = NULL
-WHERE map_vent_time - eclock > 60 * 6
+WHERE eclock - map_vent_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.vent`
 SET map_hfov = NULL, map_hfov_time = NULL
-WHERE map_hfov_time - eclock > 60 * 6
+WHERE eclock - map_hfov_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.vent`
 SET peep_vent = NULL, peep_vent_time = NULL
-WHERE peep_vent_time - eclock > 60 * 6
+WHERE eclock - peep_vent_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.vent`
 SET vent_map = NULL, vent_map_time = NULL
-WHERE vent_map_time - eclock > 60 * 6
+WHERE eclock - vent_map_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.vent`
 SET vent = NULL, vent_time = NULL
-WHERE (vent_time - eclock > 60 * 6)
+WHERE eclock - vent_time > 60 * 6
   AND vent_b != 1
 ;
 

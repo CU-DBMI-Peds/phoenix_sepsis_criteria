@@ -39,7 +39,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.creatinine` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.creatinine`
 SET creatinine = NULL, creatinine_time = NULL
-WHERE creatinine_time - eclock > 60 * 24
+WHERE eclock - creatinine_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

@@ -35,7 +35,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.paco2` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.paco2`
 SET paco2 = NULL, paco2_time = NULL
-WHERE paco2_time - eclock > 60 * 6
+WHERE eclock - paco2_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

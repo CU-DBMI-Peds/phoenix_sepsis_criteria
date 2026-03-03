@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.fibrinogen` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.fibrinogen`
 SET fibrinogen = NULL, fibrinogen_time = NULL
-WHERE fibrinogen_time - eclock > 60 * 24
+WHERE eclock - fibrinogen_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

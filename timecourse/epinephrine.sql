@@ -94,12 +94,12 @@ LIMIT 1
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.epinephrine`
 SET epinephrine = NULL, epinephrine_time = NULL
-WHERE epinephrine_time - eclock > 60 * 12
+WHERE eclock - epinephrine_time > 60 * 12
 ;
 
 UPDATE `**REDACTED**.timecourse.epinephrine`
 SET epinephrine_yn = NULL, epinephrine_yn_time = NULL
-WHERE epinephrine_yn_time - eclock > 60 * 12
+WHERE eclock - epinephrine_yn_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

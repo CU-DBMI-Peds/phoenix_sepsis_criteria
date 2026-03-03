@@ -94,12 +94,12 @@ LIMIT 1
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.dopamine`
 SET dopamine = NULL, dopamine_time = NULL
-WHERE dopamine_time - eclock > 60 * 12
+WHERE eclock - dopamine_time > 60 * 12
 ;
 
 UPDATE `**REDACTED**.timecourse.dopamine`
 SET dopamine_yn = NULL, dopamine_yn_time = NULL
-WHERE dopamine_yn_time - eclock > 60 * 12
+WHERE eclock - dopamine_yn_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

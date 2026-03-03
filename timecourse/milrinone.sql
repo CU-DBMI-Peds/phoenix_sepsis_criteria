@@ -94,12 +94,12 @@ LIMIT 1
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.milrinone`
 SET milrinone = NULL, milrinone_time = NULL
-WHERE milrinone_time - eclock > 60 * 12
+WHERE eclock - milrinone_time > 60 * 12
 ;
 
 UPDATE `**REDACTED**.timecourse.milrinone`
 SET milrinone_yn = NULL, milrinone_yn_time = NULL
-WHERE milrinone_yn_time - eclock > 60 * 12
+WHERE eclock - milrinone_yn_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

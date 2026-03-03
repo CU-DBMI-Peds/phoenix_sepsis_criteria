@@ -91,7 +91,7 @@ SET gcs_motor  = NULL, gcs_motor_time  = NULL,
     gcs_eye    = NULL, gcs_eye_time    = NULL,
     gcs_verbal = NULL, gcs_verbal_time = NULL,
     gcs_total  = NULL, gcs_total_time  = NULL
-WHERE gcs_total_time - eclock > 60 * 12
+WHERE eclock - gcs_total_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

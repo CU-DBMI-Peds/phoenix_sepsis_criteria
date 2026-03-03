@@ -32,7 +32,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.lactate` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.lactate`
 SET lactate = NULL, lactate_time = NULL
-WHERE lactate_time - eclock > 60 * 6
+WHERE eclock - lactate_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

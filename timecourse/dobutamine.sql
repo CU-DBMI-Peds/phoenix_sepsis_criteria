@@ -94,12 +94,12 @@ LIMIT 1
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.dobutamine`
 SET dobutamine = NULL, dobutamine_time = NULL
-WHERE dobutamine_time - eclock > 60 * 12
+WHERE eclock - dobutamine_time > 60 * 12
 ;
 
 UPDATE `**REDACTED**.timecourse.dobutamine`
 SET dobutamine_yn = NULL, dobutamine_yn_time = NULL
-WHERE dobutamine_yn_time - eclock > 60 * 12
+WHERE eclock - dobutamine_yn_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

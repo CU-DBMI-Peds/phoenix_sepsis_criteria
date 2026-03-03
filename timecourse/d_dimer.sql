@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.d_dimer` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.d_dimer`
 SET d_dimer = NULL, d_dimer_time = NULL
-WHERE d_dimer_time - eclock > 60 * 24
+WHERE eclock - d_dimer_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

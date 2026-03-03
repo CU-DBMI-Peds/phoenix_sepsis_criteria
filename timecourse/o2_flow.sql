@@ -47,7 +47,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.o2_flow` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.o2_flow`
 SET o2_flow = NULL, o2_flow_time = NULL
-WHERE o2_flow_time - eclock > 60 * 6
+WHERE eclock - o2_flow_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

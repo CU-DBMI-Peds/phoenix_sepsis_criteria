@@ -41,7 +41,7 @@ SELECT
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.fio2`
 SET fio2 = NULL, fio2_time = NULL
-WHERE fio2_time - eclock > 60 * 6
+WHERE eclock - fio2_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

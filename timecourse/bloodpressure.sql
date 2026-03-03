@@ -112,32 +112,32 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.bloodpressure` AS
 -- art over cuff
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET dbp_art = NULL, dbp_art_time = NULL
-WHERE dbp_art_time - eclock > 60 * 6
+WHERE eclock - dbp_art_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET dbp_cuff = NULL, dbp_cuff_time = NULL
-WHERE dbp_cuff_time - eclock > 60 * 6
+WHERE eclock - dbp_cuff_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET sbp_art = NULL, sbp_art_time = NULL
-WHERE sbp_art_time - eclock > 60 * 6
+WHERE eclock - sbp_art_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET sbp_cuff = NULL, sbp_cuff_time = NULL
-WHERE sbp_cuff_time - eclock > 60 * 6
+WHERE eclock - sbp_cuff_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET map_art = NULL, map_art_time = NULL
-WHERE map_art_time - eclock > 60 * 6
+WHERE eclock - map_art_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.bloodpressure`
 SET map_cuff = NULL, map_cuff_time = NULL
-WHERE map_cuff_time - eclock > 60 * 6
+WHERE eclock - map_cuff_time > 60 * 6
 ;
 
 

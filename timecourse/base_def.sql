@@ -32,7 +32,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.base_def` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.base_def`
 SET base_def = NULL, base_def_time = NULL
-WHERE base_def_time - eclock > 60 * 6
+WHERE eclock - base_def_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --
