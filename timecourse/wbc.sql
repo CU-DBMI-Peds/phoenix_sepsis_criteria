@@ -36,7 +36,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.wbc` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.wbc`
 SET wbc = NULL, wbc_time = NULL
-WHERE wbc_time - eclock > 60 * 24
+WHERE eclock - wbc_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

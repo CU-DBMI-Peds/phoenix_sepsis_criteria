@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.glucose` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.glucose`
 SET glucose = NULL, glucose_time = NULL
-WHERE glucose_time - eclock > 60 * 12
+WHERE eclock - glucose_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

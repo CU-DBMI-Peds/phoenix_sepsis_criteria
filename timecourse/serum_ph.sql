@@ -39,7 +39,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.serum_ph` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.serum_ph`
 SET serum_ph = NULL, serum_ph_time = NULL
-WHERE serum_ph_time - eclock > 60 * 6
+WHERE eclock - serum_ph_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

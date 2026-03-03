@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.bilirubin_tot` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.bilirubin_tot`
 SET bilirubin_tot = NULL, bilirubin_tot_time = NULL
-WHERE bilirubin_tot_time - eclock > 60 * 24
+WHERE eclock - bilirubin_tot_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

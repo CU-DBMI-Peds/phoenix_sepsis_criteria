@@ -30,12 +30,12 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.ipap_niv` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.ipap_niv`
 SET ipap_niv = NULL, ipap_niv_time = NULL
-WHERE ipap_niv_time - eclock > 60 * 6
+WHERE eclock - ipap_niv_time > 60 * 6
 ;
 
 UPDATE `**REDACTED**.timecourse.ipap_niv`
 SET ipap_niv_yn = NULL, ipap_niv_yn_time = NULL
-WHERE ipap_niv_yn_time - eclock > 60 * 6
+WHERE eclock - ipap_niv_yn_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

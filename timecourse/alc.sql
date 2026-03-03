@@ -34,7 +34,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.alc` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.alc`
 SET alc = NULL, alc_time = NULL
-WHERE alc_time - eclock > 60 * 24
+WHERE eclock - alc_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

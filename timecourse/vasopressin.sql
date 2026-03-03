@@ -94,12 +94,12 @@ LIMIT 1
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.vasopressin`
 SET vasopressin = NULL, vasopressin_time = NULL
-WHERE vasopressin_time - eclock > 60 * 12
+WHERE eclock - vasopressin_time > 60 * 12
 ;
 
 UPDATE `**REDACTED**.timecourse.vasopressin`
 SET vasopressin_yn = NULL, vasopressin_yn_time = NULL
-WHERE vasopressin_yn_time - eclock > 60 * 12
+WHERE eclock - vasopressin_yn_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

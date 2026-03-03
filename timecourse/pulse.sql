@@ -27,7 +27,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.pulse` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.pulse`
 SET pulse = NULL, pulse_time = NULL
-WHERE pulse_time - eclock > 60 * 6
+WHERE eclock - pulse_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

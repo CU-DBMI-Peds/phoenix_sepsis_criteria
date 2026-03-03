@@ -35,7 +35,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.ptt` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.ptt`
 SET ptt = NULL, ptt_time = NULL
-WHERE ptt_time - eclock > 60 * 24
+WHERE eclock - ptt_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

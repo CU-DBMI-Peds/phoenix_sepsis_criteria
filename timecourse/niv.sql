@@ -43,7 +43,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.niv` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.niv`
 SET niv = NULL, niv_time = NULL
-WHERE niv_time - eclock > 60 * 6
+WHERE eclock - niv_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

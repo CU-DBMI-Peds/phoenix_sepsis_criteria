@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.inr` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.inr`
 SET inr = NULL, inr_time = NULL
-WHERE inr_time - eclock > 60 * 24
+WHERE eclock - inr_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

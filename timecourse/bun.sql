@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.bun` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.bun`
 SET bun = NULL, bun_time = NULL
-WHERE bun_time - eclock > 60 * 24
+WHERE eclock - bun_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

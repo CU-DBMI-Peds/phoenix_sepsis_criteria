@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.hgb` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.hgb`
 SET hgb = NULL, hgb_time = NULL
-WHERE hgb_time - eclock > 60 * 24
+WHERE eclock - hgb_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

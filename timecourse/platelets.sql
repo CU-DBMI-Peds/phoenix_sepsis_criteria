@@ -33,7 +33,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.platelets` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.platelets`
 SET platelets = NULL, platelets_time = NULL
-WHERE platelets_time - eclock > 60 * 24
+WHERE eclock - platelets_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --

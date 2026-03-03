@@ -30,7 +30,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.respiratory_rate` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.respiratory_rate`
 SET respiratory_rate = NULL, respiratory_rate_time = NULL
-WHERE respiratory_rate_time - eclock > 60 * 6
+WHERE eclock - respiratory_rate_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

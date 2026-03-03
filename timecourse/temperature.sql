@@ -30,7 +30,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.temperature` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.temperature`
 SET temperature = NULL, temperature_time = NULL
-WHERE temperature_time - eclock > 60 * 6
+WHERE eclock - temperature_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

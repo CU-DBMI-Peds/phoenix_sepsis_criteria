@@ -26,7 +26,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.crrt` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.crrt`
 SET crrt = NULL, crrt_time = NULL
-WHERE crrt_time - eclock > 60 * 12
+WHERE eclock - crrt_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

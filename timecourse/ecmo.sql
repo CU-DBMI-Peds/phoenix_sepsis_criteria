@@ -33,7 +33,7 @@ SET ecmo = NULL
   , ecmo_va = NULL
   , ecmo_vv = NULL
   , ecmo_time = NULL
-WHERE ecmo_time - eclock > 60 * 12
+WHERE eclock - ecmo_time > 60 * 12
 ;
 
 -- -------------------------------------------------------------------------- --

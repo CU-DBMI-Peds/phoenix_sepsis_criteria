@@ -51,7 +51,7 @@ SELECT
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.spo2`
 SET spo2 = NULL, spo2_time = NULL
-WHERE spo2_time - eclock > 60 * 6
+WHERE eclock - spo2_time > 60 * 6
 ;
 
 -- -------------------------------------------------------------------------- --

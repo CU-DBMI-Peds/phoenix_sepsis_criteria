@@ -80,7 +80,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.weight` AS
 -- re: **REDACTED**/issues/117
 --UPDATE `**REDACTED**.timecourse.weight`
 --SET weight_time = NULL, weight_time = NULL
---WHERE weight_time - eclock > 60 * 24 * 30.5 -- mintues * hours * days = 1 month
+--WHERE eclock - weight_time > 60 * 24 * 30.5 -- mintues * hours * days = 1 month
 --;
 
 -- -------------------------------------------------------------------------- --

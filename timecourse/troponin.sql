@@ -34,7 +34,7 @@ CREATE OR REPLACE TABLE `**REDACTED**.timecourse.troponin` AS
 -- re: **REDACTED**/issues/117
 UPDATE `**REDACTED**.timecourse.troponin`
 SET troponin = NULL, troponin_time = NULL
-WHERE troponin_time - eclock > 60 * 24
+WHERE eclock - troponin_time > 60 * 24
 ;
 
 -- -------------------------------------------------------------------------- --
